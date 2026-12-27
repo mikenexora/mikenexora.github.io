@@ -10,7 +10,7 @@ Built with the [al-folio](https://github.com/alshedivat/al-folio) template (MIT 
 | News | add a file to `_news/` (copy an existing one) |
 | Publications | `_bibliography/papers.bib` (`selected = {true}` also shows the paper on the home page) |
 | Projects | `_projects/` |
-| Hobbies | `_data/hobbies.yml`; put photos (`.jpg`, `.png`) in `assets/img/photography/` |
+| Hobbies | `_data/hobbies.yml`; put photos (`.jpg`, `.png`) in a group folder under `assets/img/photography/`, after removing location data |
 | CV: education, experience, awards | `_data/cv.yml` |
 | CV PDF, linked at the end of the CV page | `assets/pdf/Quang_Manh_Hoang_CV.pdf` (replace it, keep the name) |
 | Email, Google Scholar, GitHub, LinkedIn, ORCID | `_data/socials.yml` |

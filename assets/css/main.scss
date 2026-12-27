@@ -63,6 +63,11 @@ html[data-theme="dark"] {
     margin-right: 0.5rem;
   }
 
+  h3 {
+    font-size: 1.25rem;
+    margin: 1.25rem 0 0.75rem;
+  }
+
   .hobby-link {
     border: 1px solid var(--global-theme-color);
     color: var(--global-theme-color);
@@ -71,15 +76,26 @@ html[data-theme="dark"] {
 }
 
 .hobby-photos {
-  columns: 3 240px;
-  column-gap: 0.75rem;
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, 1fr);
 
+  @media (min-width: 576px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  // Square previews; clicking a photo shows all of it.
   img {
+    aspect-ratio: 1;
     border-radius: 0.25rem;
-    height: auto;
-    margin-bottom: 0.75rem;
+    object-fit: cover;
     width: 100%;
   }
+}
+
+// The enlarged copy keeps the square box, so fit the whole photo inside it.
+.medium-zoom-image--opened {
+  object-fit: contain;
 }
 
 .hobby-video iframe {

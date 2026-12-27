@@ -12,19 +12,21 @@ nav_order: 4
 {% for hobby in site.data.hobbies %}
 <section id="{{ hobby.name | slugify }}">
 <h2><i class="{{ hobby.icon }}" aria-hidden="true"></i> {{ hobby.name }}</h2>
-{{ hobby.text | markdownify }}
-{% if hobby.photos %}
+{% if hobby.text %}{{ hobby.text | markdownify }}{% endif %}
+{% assign files = site.static_files | sort: 'path' %}
+{% for group in hobby.photos %}
+<h3>{{ group.title }}</h3>
 <div class="hobby-photos">
-{% for file in site.static_files %}
+{% for file in files %}
 {% assign ext = file.extname | downcase %}
 {% assign folder = file.path | remove: file.name %}
-{% if folder == hobby.photos and ext != '.webp' and ext != '' %}
+{% if folder == group.folder and ext != '.webp' and ext != '' %}
 {% assign base = folder | append: file.basename | relative_url %}
-<img src="{{ base }}-800.webp" srcset="{{ base }}-480.webp 480w, {{ base }}-800.webp 800w, {{ base }}-1400.webp 1400w" sizes="(min-width: 768px) 290px, 95vw" alt="{{ file.basename | replace: '-', ' ' | replace: '_', ' ' }}" loading="lazy" data-zoomable>
+<img src="{{ base }}-800.webp" srcset="{{ base }}-480.webp 480w, {{ base }}-800.webp 800w, {{ base }}-1400.webp 1400w" sizes="(min-width: 576px) 400px, 65vw" alt="{{ file.basename | replace: '-', ' ' | replace: '_', ' ' }}" loading="lazy" data-zoomable data-zoom-src="{{ base }}-1400.webp">
 {% endif %}
 {% endfor %}
 </div>
-{% endif %}
+{% endfor %}
 {% for id in hobby.videos %}
 <div class="hobby-video"><iframe src="https://www.youtube-nocookie.com/embed/{{ id }}" title="{{ hobby.name }} video" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
 {% endfor %}
