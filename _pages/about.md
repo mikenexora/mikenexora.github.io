@@ -28,4 +28,4 @@ I am a third-year Ph.D. candidate in Electrical Engineering at the University of
 
 What I enjoy most is seeing a system behave exactly as I intended when I designed its controller. I also like debugging simulations with a divide-and-conquer approach, and validating the full system on controller hardware-in-the-loop (CHIL).
 
-I received my B.S. in Control Engineering and Automation from Hanoi University of Science and Technology, where I spent most of my time doing research at CTILab.
+I received my B.S. in Control Engineering and Automation from Hanoi University of Science and Technology, where I spent most of my time doing research at [CTILab4EV](https://sites.google.com/view/ctilab4evs).
