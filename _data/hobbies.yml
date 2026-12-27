@@ -1,14 +1,26 @@
 # Sections of the hobbies page, shown in this order. Copy a block to add a hobby.
 #   name, icon   heading and its Font Awesome icon (https://fontawesome.com/search?o=r&m=free)
 #   text         a short description (Markdown)
-#   photos       folder whose .jpg/.jpeg/.png files are shown as a gallery
+#   photos       photo groups: a title and a folder. Every .jpg/.jpeg/.png file in the folder is shown,
+#                and its file name is used as the description, e.g. tatami-room.jpg
 #   videos       list of YouTube video ids, e.g. [dQw4w9WgXcQ]
 #   link         button to another page: url and label
 
 - name: Photography
   icon: fa-solid fa-camera
-  text: Photos coming soon.
-  photos: /assets/img/photography/
+  photos:
+    - title: Sunsets
+      folder: /assets/img/photography/sunsets/
+    - title: Cities and Architecture
+      folder: /assets/img/photography/cities/
+    - title: Sea, Sky and Open Road
+      folder: /assets/img/photography/outdoors/
+    - title: Holiday Lights
+      folder: /assets/img/photography/holiday-lights/
+    - title: Winter
+      folder: /assets/img/photography/winter/
+    - title: Everyday Life
+      folder: /assets/img/photography/everyday/
 
 - name: Piano
   icon: fa-solid fa-music
