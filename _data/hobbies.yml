@@ -15,6 +15,12 @@
   text: Recordings coming soon.
   videos: []
 
+- name: Listening to Music
+  icon: fa-solid fa-headphones
+  text: |
+    - **Alternative Pop:** sombr, Cigarettes After Sex, Thịnh Suy, Obito
+    - **Rap:** Obito, Low G, MCK
+
 - name: Electronics Programming
   icon: fa-solid fa-microchip
   text: My modeling, control and software work is on the projects page.
