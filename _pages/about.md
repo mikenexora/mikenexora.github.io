@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student in Electrical Engineering, <a href="https://umdearborn.edu/">University of Michigan–Dearborn</a>
+subtitle: Ph.D. Candidate in Electrical Engineering, <a href="https://umdearborn.edu/">University of Michigan–Dearborn</a>
 
 profile:
   align: right
@@ -24,8 +24,8 @@ latest_posts:
   enabled: false
 ---
 
-Quang Manh Hoang is a Ph.D. student in the Department of Electrical and Computer Engineering at the University of Michigan–Dearborn, USA, where his research centers on **dynamic and stability analysis of inverter-dominated power systems( Inverter-based resources, AI data center)**.
+I am a third-year Ph.D. candidate in Electrical Engineering at the University of Michigan–Dearborn. My research interest is **decentralized stability and control of converter-dominated power systems**, including inverter-based resources and AI data centers.
 
-He holds a B.Sc. in Control Engineering and Automation from Hanoi University of Science and Technology, Vietnam, and is a recipient of the **Best Graduate Thesis Award**, the **Excellent Encouraging Study Scholarship**, and the **Future Energy Scholarship**. As a peer reviewer for IEEE ECCE 2025, he contributes to the field's scholarly discourse.
+What I enjoy most is seeing a system behave exactly as I intended when I designed its controller. I also like debugging simulations with a divide-and-conquer approach, and validating the full system on controller hardware-in-the-loop (CHIL).
 
-Driven by a commitment to bridging theoretical innovation with real-world applications to enhance the stability of renewable-rich power systems, he strives to advance sustainable energy solutions.
+I received my B.S. in Control Engineering and Automation from Hanoi University of Science and Technology, where I spent most of my time doing research at CTILab.
