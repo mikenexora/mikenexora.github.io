@@ -33,6 +33,10 @@
     - **Alternative Pop:** sombr, Cigarettes After Sex, Thịnh Suy, Obito
     - **Rap:** Obito, Low G, MCK
 
+- name: Sports
+  icon: fa-solid fa-futbol
+  text: Soccer, tennis, table tennis and foosball.
+
 - name: Electronics Programming
   icon: fa-solid fa-microchip
   text: My modeling, control and software work is on the projects page.
