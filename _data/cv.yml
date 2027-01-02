@@ -44,8 +44,9 @@ cv:
         summary: Recognized for academic performance and undergraduate research.
       - title: Excellent Encouraging Study Scholarship
       - title: Future Energy Scholarship
-    Academic Service:
-      - bullet: "**IEEE ECCE 2025**: Peer Reviewer"
+    Peer Review:
+      - bullet: "**Journals**: Journal of Modern Power Systems and Clean Energy (MPCE), IEEE Power Engineering Letters"
+      - bullet: "**Conferences**: IEEE Energy Conversion Congress and Exposition (ECCE, 2025), Texas Power and Energy Conference (TPEC), IEEE Green Technologies Conference (GreenTech)"
     Research Interests:
       - bullet: Power-system stability and dynamics
       - bullet: Grid-forming inverter control
